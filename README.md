@@ -9,9 +9,9 @@
 <h3 align="center">LiveDashboard Plugin for Timeless Logs</h3>
 
 <p align="center">
-  <a href="https://hex.pm/packages/timeless_logs_dashboard"><img src="https://img.shields.io/hexpm/v/timeless_logs_dashboard.svg" alt="Hex.pm"></a>
-  <a href="https://hexdocs.pm/timeless_logs_dashboard"><img src="https://img.shields.io/badge/docs-hexdocs-blue.svg" alt="Docs"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/hexpm/l/timeless_logs_dashboard.svg" alt="License"></a>
+  <a href="https://hex.pm/packages/timeless_logs_dashboard"><img src="https://raw.githubusercontent.com/TimelessMetrics/timeless_logs_dashboard/main/docs/badges/hex.svg" alt="Hex.pm"></a>
+  <a href="https://hexdocs.pm/timeless_logs_dashboard"><img src="https://raw.githubusercontent.com/TimelessMetrics/timeless_logs_dashboard/main/docs/badges/docs.svg" alt="Docs"></a>
+  <a href="LICENSE"><img src="https://raw.githubusercontent.com/TimelessMetrics/timeless_logs_dashboard/main/docs/badges/license.svg" alt="License"></a>
 </p>
 
 ---
